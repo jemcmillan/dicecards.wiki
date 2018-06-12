@@ -12,7 +12,7 @@ The complete survey can be found in the Appendix.
 
 **Survey Results**
 
-Positive Indicators:
+**Positive Indicators:**
 
 80% of the stakeholders spent more than 20 minutes reviewing the DICE Cards site. 20% spent about 20 minutes.
 * Time on the site can be an indication of the level of interest or involvement that a visitor has with the website. It is also a good indicator of the success of a campaign.
@@ -42,7 +42,7 @@ Comments suggested the following:
 * Offer a printable version
 * Add videos to explain concepts
 
-**Site Usability**
+### **Site Usability**
 
 The DICE Cards site was tested for readability, accessibility, and website speed.
 
