@@ -62,7 +62,7 @@ Readability and speed tests were favorable, however, there are two accessibility
 
 * Skipped Heading
 _Issue:_ The skipped heading level issue is found on all pages. The site design didn’t take into account keyboard space key navigation. Users sometimes navigate a page using the space key to jump from header to header. Placing headers out of sequence will not present the information as intended to the audience.
-_Fix:_ The fix is to replace the <h4> tag used for the sub-topic header with a <p> tag. 
+_Fix:_ The fix is to replace the heading 4 tag used for the sub-topic header with a paragraph tag. 
 
 * Contrast Error
 _Issue:_ The contrast error occurs on the Introduction and Tool Card pages because the DICE graphic text color doesn’t have enough contrast against the background color.
