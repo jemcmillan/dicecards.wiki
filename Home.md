@@ -1,5 +1,11 @@
+<img src="https://jemcmillan.github.io/dicecards/images/dice.png" width="200">
 
-![The DICE Model](https://jemcmillan.github.io/dicecards/images/dice.png =100x)
+**Design thinking for communicators:**  
+**_Introducing the DICE Model with DICE Cards_**
 
+Jon E. McMillan
+Northwestern University
+IDS Capstone Project
+Spring 2018
 
 
