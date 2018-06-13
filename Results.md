@@ -48,24 +48,24 @@ The DICE Cards site was tested for readability, accessibility, and website speed
 
 Usability Test Results
 
-READABILITY - Average grade level of about 11. It should be easily understood by 16 to 17-year old’s.	https://www.webpagefx.com/tools/read-able/ 
+READABILITY - Average grade level of about 11. It should be easily understood by 16 to 17-year old’s.  	https://www.webpagefx.com/tools/read-able/ 
 
-ACCESSIBILITY - Identified a skipped heading level, a contrast error, and that the language of the document is not identified.	
+ACCESSIBILITY - Identified a skipped heading level, a contrast error, and that the language of the document is not identified.  	
 http://wave.webaim.org
 
 WEBSITE SPEED - Performance Grade: 88; Average load time: 56ms; Performance Insights: B  
-Note: Received an A on 7 out of 8 performance insights. Received an F on the “leverage browser caching” performance insight.	https://tools.pingdom.com 
+Note: Received an A on 7 out of 8 performance insights. Received an F on the “leverage browser caching” performance insight.  	https://tools.pingdom.com 
 
 **Usability Test Summary**
 
 Readability and speed tests were favorable, however, there are two accessibility issues. 
 
 * Skipped Heading
-_Issue:_ The skipped heading level issue is found on all pages. The site design didn’t take into account keyboard space key navigation. Users sometimes navigate a page using the space key to jump from header to header. Placing headers out of sequence will not present the information as intended to the audience.
-_Fix:_ The fix is to replace the heading 4 tag used for the sub-topic header with a paragraph tag. 
+_Issue:_ The skipped heading level issue is found on all pages. The site design didn’t take into account keyboard space key navigation. Users sometimes navigate a page using the space key to jump from header to header. Placing headers out of sequence will not present the information as intended to the audience.  
+_Fix:_ The fix is to replace the heading 4 tag used for the sub-topic header with a paragraph tag.   
 
 * Contrast Error
-_Issue:_ The contrast error occurs on the Introduction and Tool Card pages because the DICE graphic text color doesn’t have enough contrast against the background color.
+_Issue:_ The contrast error occurs on the Introduction and Tool Card pages because the DICE graphic text color doesn’t have enough contrast against the background color.  
 _Fix:_ Adjust the text color to provide better contrast.
 
 **Site Size and Portability**
